@@ -1,0 +1,25 @@
+{
+  "version": "0.1.1",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/lengyuqu/agentkeybox/releases/download/v0.1.1/akb-windows-x64.zip",
+      "hash": "327aedae2c82be19a0693c7c6d5ff417549e537b02d40ad09e5999317241e3d4"
+    }
+  },
+  "bin": "akb.exe",
+  "extract": "zip",
+  "homepage": "https://github.com/lengyuqu/agentkeybox",
+  "description": "Agent-oriented Vaultwarden client: use credentials without exposing values to agents",
+  "license": "GPL-3.0-only",
+  "checkver": {
+    "url": "https://api.github.com/repos/lengyuqu/agentkeybox/releases/latest",
+    "regex": "tag_name.*v([0-9.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/lengyuqu/agentkeybox/releases/download/v$version/akb-windows-x64.zip"
+      }
+    }
+  }
+}
