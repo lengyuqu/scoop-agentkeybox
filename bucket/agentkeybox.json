@@ -1,9 +1,9 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lengyuqu/agentkeybox/releases/download/v0.4.2/akb-windows-x64.zip",
-      "hash": "fa4d4b7657901a4bcd705e09ed99aeefcf109eab3274deaae92228644fa2f3e2"
+      "url": "https://github.com/lengyuqu/agentkeybox/releases/download/v0.4.3/akb-windows-x64.zip",
+      "hash": "87fd0f3437f7574bb9df13ada55abdb9a085c27463b7694a90d56e039fecf0b4"
     }
   },
   "bin": "akb.exe",
